@@ -1,4 +1,5 @@
-function generateRandomNumber (){
-    return Math.floor(Math.random() * 100) + 1;
+function isEven(num) {
+  return num % 2 === 0;
 }
-module.exports = generateRandomNumber();
+module.exports = isEven;
+// console.log(isEven(5));
